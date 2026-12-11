@@ -1,0 +1,159 @@
+body {
+    width: 1280px;
+    margin: 0 auto;
+    background-color: white;
+    font-family: "Roboto";
+}
+
+/* Шапка */
+header {
+    padding-top: 51px;
+}
+
+/* Логотип */
+.logo {
+    font-size: 80px;
+    color: #000000;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #00cbff;
+}
+
+/* Верхнє меню */
+.top-menu {
+    margin-top: 49px;
+    height: 69px;
+    background-color: #29424e;
+    text-align: center;
+}
+
+/* Пункти верхнього меню */
+.top-menu a {
+    display: inline-block;
+    padding: 0 40px;
+    line-height: 69px;
+    font-size: 24px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* Основна частина */
+main {
+    margin-top: 51px;
+    font-size: 0; 
+}
+
+/* Бокове меню */
+.left-menu {
+    display: inline-block;
+    vertical-align: top;
+    width: 342px;
+    border: 1px solid #29424e;
+}
+
+/* Пункти бокового меню */
+.left-menu a {
+    display: block;
+    padding-left: 42px;
+    line-height: 79px;
+    font-size: 27px;
+    color: #405763;
+    text-decoration: none;
+}
+
+/* Блок з картинкою і текстом */
+.content {
+    display: inline-block;
+    vertical-align: top;
+    width: 884px;
+    margin-left: 52px;
+}
+
+/* Рамка з картинкою */
+.image-box {
+    height: 527px;
+    margin-bottom: 45px;
+    border: 1px solid #29424e;
+    text-align: center;
+    line-height: 527px;
+}
+
+.image-box img {
+    vertical-align: middle;
+}
+
+/* Параграфи */
+.content p {
+    margin-bottom: 24px;
+    padding: 0 30px;
+    font-size: 18px;
+    line-height: 24px;
+    color: #282828;
+}
+
+/* Нижня частина */
+footer {
+    margin-top: 20px;
+    height: 69px;
+    padding: 0 34px 0 44px;
+    background-color: #b4b8bc;
+    line-height: 69px;
+}
+
+/* Нижнє меню */
+.bottom-menu {
+    float: left;
+}
+
+.bottom-menu a {
+    display: inline-block;
+    margin-right: 20px;
+    font-size: 28px;
+    color: #001223;
+    text-decoration: none;
+}
+
+/* Копірайт */
+.copyright {
+    float: right;
+    font-size: 24px;
+    color: #000000;
+}
+
+
+/* Необов'язкове завдання */
+
+/* Наведення на верхнє меню */
+.top-menu a {
+    border-left: 1px solid transparent;
+    border-right: 1px solid transparent;
+}
+
+.top-menu a:hover {
+    background-color: #142b38;
+    border-color: #828282;
+}
+
+/* Наведення на бокове меню */
+.left-menu a:hover {
+    padding-left: 69px;
+    background-color: #dcdcdc;
+    color: #000000;
+}
+
+/* Наведення на нижнє меню */
+.bottom-menu a:hover {
+    color: #0082a9;
+    text-decoration: underline;
+}
+
+/* Збільшення картинки */
+.image-box img {
+    transition: transform 0.5s;
+}
+
+.image-box:hover img {
+    transform: scale(1.1);
+}

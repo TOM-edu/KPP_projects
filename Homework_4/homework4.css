@@ -1,0 +1,283 @@
+/* Фон на весь екран зі збереженням пропорцій */
+body {
+    min-height: 100vh;
+    background: url("images/background.jpg") no-repeat center;
+    background-size: cover;
+    font-family: Verdana, sans-serif;
+}
+
+/* Шапка (напівпрозора) */
+header {
+    display: flex;
+    align-items: flex-start;
+    height: 38px;
+    padding: 16px 75px 0 81px;
+    background-color: rgba(0, 0, 0, 0.41);
+}
+
+.logo {
+    margin-right: auto;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 22px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.logo:hover {
+    color: #3cb878;
+}
+
+/* Іконки - один файл-спрайт */
+.icons {
+    display: flex;
+}
+
+.icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 27px;
+    background: url("images/icons.png") no-repeat;
+}
+
+.icon-forum {
+    width: 28px;
+    margin-right: 28px;
+    background-position: -30px 0;
+}
+
+.icon-journey {
+    margin-right: 25px;
+    background-position: -68px 0;
+}
+
+/* При наведенні - зелені іконки з нижнього ряду спрайту */
+.icon-calendar:hover {
+    background-position: 0 -20px;
+}
+
+.icon-forum:hover {
+    background-position: -30px -20px;
+}
+
+.icon-journey:hover {
+    background-position: -68px -20px;
+}
+
+/* Welcome, Log In or Sign Up */
+.welcome {
+    margin-top: 1px;
+    padding-left: 24px;
+    border-left: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 14px;
+    line-height: 19px;
+    color: #ffffff;
+}
+
+/* Зелені посилання */
+.welcome a,
+.login-link,
+.agree a {
+    color: #3cb878;
+    text-decoration: none;
+}
+
+/* Підкреслення при наведенні (напівпрозоре, на 2px нижче тексту) */
+.welcome a:hover,
+.login-link:hover,
+.agree a:hover {
+    text-decoration: underline;
+    text-decoration-color: rgba(60, 184, 120, 0.4);
+    text-underline-offset: 2px;
+}
+
+/* Центрування форми (висота екрана мінус шапка) */
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 54px);
+}
+
+/* Форма */
+.signup {
+    position: relative;
+    width: 322px;
+    padding: 29px 60px 32px 62px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.52);
+}
+
+/* Sign Up + Log In */
+.signup-top {
+    height: 34px;
+}
+
+.signup-top h1 {
+    float: left;
+    margin-left: -2px;
+    font-size: 20px;
+    line-height: 14px;
+    color: #434343;
+}
+
+/* Зелений квадрат зліва від Sign Up */
+.signup-top h1::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 29px;
+    width: 18px;
+    height: 18px;
+    background-color: #3cb878;
+}
+
+.login-link {
+    float: right;
+    margin-right: -2px;
+    font-size: 14px;
+    line-height: 18px;
+}
+
+/* Кнопки Facebook і Google */
+.social {
+    display: flex;
+    justify-content: space-between;
+}
+
+.social-btn {
+    width: 157px;
+    height: 46px;
+    border-radius: 3px;
+    font-size: 16px;
+    line-height: 46px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* Іконка + вертикальна лінія справа від неї */
+.social-icon {
+    float: left;
+    width: 46px;
+    height: 28px;
+    margin-top: 9px;
+    border-right: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.facebook {
+    background-color: #305db8;
+}
+
+.facebook .social-icon {
+    margin-right: 18px;
+    background: url("images/facebook.png") no-repeat 20px 4px;
+}
+
+.facebook:hover {
+    background-color: #264b96;
+}
+
+.google {
+    background-color: #df4a32;
+}
+
+.google .social-icon {
+    margin-right: 25px;
+    background: url("images/google.png") no-repeat 13px 6px;
+}
+
+.google:hover {
+    background-color: #c3412c;
+}
+
+/* or з лініями з боків */
+.or {
+    position: relative;
+    margin: 29px 0 16px;
+    font-size: 14px;
+    color: #848484;
+    text-align: center;
+}
+
+.or::before,
+.or::after {
+    content: "";
+    position: absolute;
+    top: 8px;
+    width: 135px;
+    height: 1px;
+    background-color: #eaeaea;
+}
+
+.or::before {
+    left: 0;
+}
+
+.or::after {
+    right: 0;
+}
+
+/* Поля вводу */
+.field {
+    display: block;
+    width: 286px; /* 322 - 17*2 (padding) - 1*2 (border) */
+    height: 43px; /* 46 - 1*2 (border) - 1 (padding знизу) */
+    margin-bottom: 9px;
+    padding: 0 17px 1px;
+    border: 1px solid #eaeaea;
+    border-radius: 3px;
+    font-family: Verdana, sans-serif;
+    font-size: 14px;
+    color: #434343;
+}
+
+.field-first {
+    margin-bottom: 17px;
+}
+
+.field::placeholder {
+    color: #bebebe;
+}
+
+/* Виділення поля, поки в нього вводять текст */
+.field:focus {
+    border-color: #ffffff;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.21);
+    outline: none;
+}
+
+/* Чекбокс */
+.agree {
+    display: flex;
+    padding-top: 10px;
+    font-size: 14px;
+    line-height: 18px;
+    color: #434343;
+}
+
+.agree input {
+    width: 20px;
+    height: 20px;
+    margin: 0 10px 0 0;
+}
+
+/* Кнопка Create Account */
+.create-btn {
+    display: block;
+    width: 322px;
+    height: 46px;
+    margin-top: 25px;
+    padding: 0 0 1px;
+    border: none;
+    border-radius: 3px;
+    background-color: #3cb878;
+    font-family: Verdana, sans-serif;
+    font-size: 16px;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.create-btn:hover {
+    background-color: #329a65;
+}

@@ -1,0 +1,350 @@
+body {
+    font-family: "Open Sans", sans-serif;
+    color: #353a3d;
+}
+
+/* Контейнер 1170px (у макеті зміщений на 5px праворуч від центру) */
+.container {
+    width: 1170px;
+    margin: 0 auto;
+    padding-left: 10px;
+}
+
+/* Заголовки секцій */
+.section-title {
+    margin-bottom: 50px;
+    font-size: 27px;
+    font-weight: bold;
+    color: #18b4cf;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/* ===== Верхнє меню (Flexbox) ===== */
+.navbar {
+    display: flex;
+    align-items: center;
+    height: 70px;
+    background-color: #1d2124;
+}
+
+.logo {
+    display: flex;
+    font-size: 22px;
+    font-weight: bold;
+    line-height: 68px; /* текст на висоті як у макеті */
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* Темний квадрат з іконкою */
+.logo-icon {
+    margin-right: 6px;
+    padding: 22px 21px 21px;
+    background-color: rgba(0, 0, 0, 0.11);
+}
+
+.logo-icon img {
+    display: block;
+}
+
+/* Меню по центру між логотипом і пошуком */
+.menu {
+    display: flex;
+    justify-content: space-between;
+    width: 702px;
+    margin: 2px auto 0;
+}
+
+.menu a {
+    font-size: 15px;
+    font-weight: 600;
+    color: #ffffff;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+/* Кнопка пошуку (іконка Font Awesome) */
+.search {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 68px;
+    height: 70px;
+    background-color: rgba(0, 0, 0, 0.22);
+    font-size: 18px;
+    color: #f8f8f8;
+}
+
+/* ===== The latest news (Flexbox) ===== */
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 252px;
+    padding-top: 123px; /* разом 375px */
+    /* фон зафіксований і затемнений напівпрозорим шаром */
+    background-image: linear-gradient(rgba(36, 36, 36, 0.4), rgba(36, 36, 36, 0.4)), url("images/header-bg.jpeg");
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.hero h1 {
+    margin-bottom: 42px;
+    font-size: 27px;
+    color: #ffffff;
+}
+
+.hero-buttons {
+    display: flex;
+}
+
+.btn {
+    width: 170px;
+    height: 55px;
+    border-radius: 3px;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 55px;
+    color: #ffffff;
+    text-align: center;
+    text-decoration: none;
+}
+
+.btn-subscribe {
+    margin-right: 20px;
+    background-color: #89ca62;
+}
+
+.btn-articles {
+    background-color: #14b9d5;
+}
+
+/* ===== Most popular posts (Flexbox) ===== */
+.popular {
+    padding: 56px 0 40px;
+    background-color: #f2f2f2;
+}
+
+.popular-list {
+    display: flex;
+    justify-content: space-between;
+}
+
+.popular-column {
+    width: 370px;
+}
+
+.popular-post {
+    margin-bottom: 32px;
+    background-color: #ffffff;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.03);
+}
+
+/* у макеті над цією картинкою біла смужка 4px */
+.popular-post-3 {
+    margin-top: -4px;
+    padding-top: 4px;
+}
+
+.popular-post img {
+    display: block;
+}
+
+.popular-post h3 {
+    padding: 19px 0 24px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* ===== Our most popular clients (CSS Grid) ===== */
+.clients {
+    display: grid;
+    justify-items: center;
+    align-content: start;
+    height: 393px;
+    padding-top: 195px; /* разом 588px */
+    background-image: linear-gradient(rgba(36, 36, 36, 0.4), rgba(36, 36, 36, 0.4)), url("images/parallax-bg.jpeg");
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.clients-title {
+    margin-left: 2px; /* у макеті заголовок на 1px правіше центру */
+    font-size: 32px;
+    font-weight: bold;
+    color: #ffffff;
+    text-transform: uppercase;
+}
+
+/* бірюзова лінія під заголовком */
+.clients-title::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    margin: 52px auto 0;
+    background-color: #169cb4;
+}
+
+.brands {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    justify-content: center;
+    align-items: center;
+    column-gap: 75px;
+    margin-top: 58px;
+}
+
+/* у макеті перший і третій логотипи на 3px вище */
+.brands img:nth-child(odd) {
+    margin-bottom: 6px;
+}
+
+/* ===== Top rated (CSS Grid) ===== */
+.top-rated {
+    padding-top: 59px;
+}
+
+.top-rated-list {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+}
+
+.top-rated-list img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover; /* щоб на інших ширинах екрану картинки не розтягувались */
+}
+
+/* ===== Hot news (CSS Grid) ===== */
+.hot-news {
+    padding: 56px 0 70px;
+}
+
+.hot-news .section-title {
+    margin-bottom: 49px;
+}
+
+/* 7 колонок: 277 + 35 (відступ) + 242 + 60 (відступ) + 242 + 35 (відступ) + 277 */
+.news-list {
+    display: grid;
+    grid-template-columns: 277px 35px 242px 60px 242px 35px 277px;
+    grid-template-areas:
+        "news1 news1 news1 news1 news1 .     news2"
+        "news3 news3 news3 .     news4 news4 news4"
+        "news5 news5 news5 .     news6 news6 news6"
+        "news7 .     news8 news8 news8 news8 news8";
+    justify-content: center;
+    row-gap: 43px;
+}
+
+.news-1 {
+    grid-area: news1;
+}
+
+.news-2 {
+    grid-area: news2;
+}
+
+.news-3 {
+    grid-area: news3;
+}
+
+.news-4 {
+    grid-area: news4;
+}
+
+.news-5 {
+    grid-area: news5;
+}
+
+.news-6 {
+    grid-area: news6;
+}
+
+.news-7 {
+    grid-area: news7;
+}
+
+.news-8 {
+    grid-area: news8;
+}
+
+.news {
+    background-color: #f9f7f7;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.03);
+}
+
+.news img {
+    display: block;
+}
+
+.news h3 {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.news p {
+    height: 84px; /* у макеті видно 4 рядки */
+    margin-top: 19px;
+    overflow: hidden;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 21px;
+    color: #5b6469;
+}
+
+.news-text {
+    padding: 19px 27px 18px 20px;
+    text-align: right;
+}
+
+/* Картка з картинкою зліва і текстом справа */
+.news-side {
+    display: grid;
+    grid-template-columns: 483px 1fr;
+}
+
+.news-side .news-text {
+    padding: 40px 24px 0 29px;
+}
+
+.news-side p {
+    height: 147px; /* у макеті видно 7 рядків */
+}
+
+/* Маленька картка з назвою під картинкою */
+.news-small h3 {
+    padding-top: 13px;
+    text-align: center;
+}
+
+/* ===== Підвал (CSS Grid) ===== */
+footer {
+    background-color: #1d2124;
+}
+
+.footer-inner {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    height: 79px;
+}
+
+.copyright {
+    font-size: 13px;
+    color: #ffffff;
+}
+
+.footer-logo {
+    margin-top: 2px;
+}
+
+.footer-logo img {
+    display: block;
+}

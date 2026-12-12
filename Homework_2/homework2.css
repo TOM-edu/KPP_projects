@@ -50,6 +50,7 @@ main {
     display: inline-block;
     vertical-align: top;
     width: 342px;
+    padding: 1px 0;
     border: 1px solid #29424e;
 }
 
@@ -95,7 +96,7 @@ main {
 
 /* Нижня частина */
 footer {
-    margin-top: 20px;
+    margin-top: 21px;
     height: 69px;
     padding: 0 34px 0 44px;
     background-color: #b4b8bc;

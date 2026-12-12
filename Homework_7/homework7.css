@@ -1,0 +1,44 @@
+body {
+    background-color: #111111;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    color: #fbcf00;
+}
+
+/* Сцена на весь екран з перспективою */
+.scene {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    perspective: 250px;
+}
+
+/* Блок з текстом, нахилений назад */
+.crawl {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 960px;
+    margin-left: -480px;
+    font-size: 48px;
+    line-height: 1.35;
+    transform-origin: 50% 0; /* нахиляємо навколо верхнього краю блока */
+    animation: crawl 30s linear infinite;
+}
+
+/* Заголовки */
+.episode,
+.title {
+    margin-bottom: 36px;
+    text-align: center;
+}
+
+/* Текст повзе вгору і віддаляється, через 30 секунд усе починається знову */
+@keyframes crawl {
+    from {
+        transform: rotateX(25deg) translateY(90px);
+    }
+    to {
+        transform: rotateX(25deg) translateY(-1210px);
+    }
+}

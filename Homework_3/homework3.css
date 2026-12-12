@@ -1,0 +1,147 @@
+body {
+    width: 1063px;
+    margin: 0 auto;
+    padding-left: 7px; /* в макеті відступ зліва 155px, справа 148px */
+    background: #000000 url("images/background.jpg") no-repeat center top;
+    background-size: cover;
+    font-family: Verdana, sans-serif;
+    color: #ffffff;
+}
+
+/* Шапка */
+header {
+    height: 90px;
+    padding-top: 49px;
+}
+
+/* Логотип: іконка - фон посилання, текст - звичайний текст */
+.logo {
+    float: left;
+    padding-left: 59px;
+    background: url("images/logo.png") no-repeat;
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo-milan {
+    display: block;
+    font-size: 29px;
+    line-height: 21px;
+}
+
+.logo-holidays {
+    display: block;
+    margin-top: 6px;
+    font-size: 18px;
+    line-height: 20px;
+}
+
+.logo:hover {
+    background-image: url("images/logo-hover.png");
+    color: #f26522;
+}
+
+/* Контакти */
+.contacts {
+    float: right;
+    margin-top: 4px;
+    font-size: 18px;
+    line-height: 22px;
+    text-align: right;
+}
+
+/* Картки з турами */
+.card {
+    float: left;
+    width: 311px;
+    margin-right: 65px;
+    margin-bottom: 56px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* Остання картка в рядку без відступу справа */
+.card:nth-child(3n) {
+    margin-right: 0;
+}
+
+/* Фото з білою рамкою і тінню */
+.card-photo {
+    position: relative;
+    padding: 2px;
+    background-color: #ffffff;
+    box-shadow: 0 17px 24px #000000;
+}
+
+.card-photo img {
+    display: block;
+}
+
+/* Назва туру (relative - щоб тінь від фото не перекривала текст) */
+.card-title {
+    position: relative;
+    margin-top: 16px;
+    font-size: 18px;
+    line-height: 22px;
+    text-align: center;
+}
+
+/* Помаранчевий блок (видно тільки при наведенні) */
+.card-info {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 48px;
+    padding: 15px 0 0 22px;
+    background-color: #f26522;
+}
+
+.card-from {
+    font-size: 10px;
+}
+
+.card-price {
+    margin-top: 3px;
+    font-size: 20px;
+}
+
+.card-details {
+    position: absolute;
+    right: 19px;
+    bottom: 15px;
+    font-size: 14px;
+}
+
+/* Стрілочка через псевдоелемент */
+.card-details::after {
+    content: "";
+    display: inline-block;
+    width: 5px;
+    height: 5px;
+    margin-left: 13px;
+    border-top: 2px solid #ffffff;
+    border-right: 2px solid #ffffff;
+    transform: rotate(45deg);
+    vertical-align: 1px;
+    opacity: 0.5;
+}
+
+/* Наведення на картку */
+.card:hover .card-info {
+    display: block;
+}
+
+.card:hover .card-title {
+    color: #f26522;
+}
+
+/* Нижня частина */
+footer {
+    clear: both;
+    padding: 1px 0 20px;
+    font-size: 12px;
+    text-align: center;
+}

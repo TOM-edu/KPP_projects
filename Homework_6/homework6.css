@@ -1,9 +1,15 @@
+@font-face {
+    font-family: "Open Sans";
+    src: url(fonts/OpenSans.ttf);
+    font-weight: 300 800;
+}
+
 body {
     font-family: "Open Sans", sans-serif;
     color: #353a3d;
 }
 
-/* Контейнер 1170px (у макеті зміщений на 5px праворуч від центру) */
+/* Контейнер 1170px */
 .container {
     width: 1170px;
     margin: 0 auto;
@@ -32,7 +38,7 @@ body {
     display: flex;
     font-size: 22px;
     font-weight: bold;
-    line-height: 68px; /* текст на висоті як у макеті */
+    line-height: 68px;
     color: #ffffff;
     text-decoration: none;
 }
@@ -64,7 +70,7 @@ body {
     text-decoration: none;
 }
 
-/* Кнопка пошуку (іконка Font Awesome) */
+/* Кнопка пошуку */
 .search {
     display: flex;
     justify-content: center;
@@ -173,7 +179,7 @@ body {
 }
 
 .clients-title {
-    margin-left: 2px; /* у макеті заголовок на 1px правіше центру */
+    margin-left: 2px;
     font-size: 32px;
     font-weight: bold;
     color: #ffffff;
@@ -199,7 +205,6 @@ body {
     margin-top: 58px;
 }
 
-/* у макеті перший і третій логотипи на 3px вище */
 .brands img:nth-child(odd) {
     margin-bottom: 6px;
 }
@@ -315,7 +320,7 @@ body {
 }
 
 .news-side p {
-    height: 147px; /* у макеті видно 7 рядків */
+    height: 147px; 
 }
 
 /* Маленька картка з назвою під картинкою */

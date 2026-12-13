@@ -1,4 +1,4 @@
-/* Фон на весь екран зі збереженням пропорцій */
+/* Фон на весь екран */
 body {
     min-height: 100vh;
     background: url("images/background.jpg") no-repeat center;
@@ -6,7 +6,7 @@ body {
     font-family: Verdana, sans-serif;
 }
 
-/* Шапка (напівпрозора) */
+/* Шапка */
 header {
     display: flex;
     align-items: flex-start;
@@ -82,7 +82,7 @@ header {
     text-decoration: none;
 }
 
-/* Підкреслення при наведенні (напівпрозоре, на 2px нижче тексту) */
+/* Підкреслення при наведенні */
 .welcome a:hover,
 .login-link:hover,
 .agree a:hover {
@@ -91,7 +91,7 @@ header {
     text-underline-offset: 2px;
 }
 
-/* Центрування форми (висота екрана мінус шапка) */
+/* Центрування форми */
 main {
     display: flex;
     justify-content: center;

@@ -1,7 +1,7 @@
 body {
     width: 1063px;
     margin: 0 auto;
-    padding-left: 7px; /* в макеті відступ зліва 155px, справа 148px */
+    padding-left: 7px; 
     background: #000000 url("images/background.jpg") no-repeat center top;
     background-size: cover;
     font-family: Verdana, sans-serif;
@@ -14,7 +14,7 @@ header {
     padding-top: 49px;
 }
 
-/* Логотип: іконка - фон посилання, текст - звичайний текст */
+/* Логотип: іконка - фон посилання */
 .logo {
     float: left;
     padding-left: 59px;

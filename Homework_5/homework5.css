@@ -1,3 +1,9 @@
+@font-face {
+    font-family: "Arimo";
+    src: url(fonts/Arimo.ttf);
+    font-weight: 400 700;
+}
+
 body {
     padding: 24px 8px 0 0; /* в макеті відступ зліва 22px, справа 30px */
     background-color: #3a4965;

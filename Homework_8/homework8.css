@@ -1,3 +1,22 @@
+@font-face {
+    font-family: "Roboto";
+    src: url(fonts/Roboto.ttf);
+    font-weight: 100 900;
+}
+
+@font-face {
+    font-family: "Open Sans";
+    src: url(fonts/OpenSans.ttf);
+    font-weight: 300 800;
+}
+
+@font-face {
+    font-family: "Open Sans";
+    src: url(fonts/OpenSans-Italic.ttf);
+    font-weight: 300 800;
+    font-style: italic;
+}
+
 body {
     font-family: "Roboto", sans-serif;
     color: #424f57;
@@ -100,9 +119,6 @@ body {
 }
 
 /* ===== Паралакс ===== */
-/* Фонова картинка з background-attachment: fixed стоїть на місці,
-   а блок з текстом прокручується, тому фон рухається повільніше.
-   Зверху лежить затемнення з дрібною шахівницею (pattern.png) */
 .banner,
 .companies,
 .testimonials {
@@ -124,9 +140,7 @@ body {
     background-image: url(images/pattern.png), url(images/bg3.jpg);
 }
 
-/* ===== Трикутники на чистому CSS ===== */
-/* Білий трикутник вістрям донизу перед блоком
-   (заходить на 1px вище блока, щоб на стику не було тонкої лінії) */
+/* Трикутники на CSS */
 .companies::before,
 .testimonials::before {
     content: "";
@@ -139,8 +153,7 @@ body {
     clip-path: polygon(0 0, 100% 0, 50% 100%);
 }
 
-/* Білі кути після блока, щоб низ блока був трикутником
-   (теж на 1px нижче блока) */
+/* Білі кути після блока, щоб низ блока був трикутником */
 .banner::after,
 .companies::after,
 .testimonials::after {
@@ -329,7 +342,7 @@ body {
     text-align: center;
 }
 
-/* line-height 20px, щоб більший жирний текст не збільшував висоту рядка */
+/* line-height 20px */
 .footer b {
     font-size: 16px;
     font-weight: bold;
